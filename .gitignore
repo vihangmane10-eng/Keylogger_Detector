@@ -8,23 +8,21 @@ __pycache__/
 .venv1/
 venv/
 
-# PyCharm
+# IDEs
 .idea/
+.vscode/
 
 # Jupyter
 .ipynb_checkpoints/
 
-# Dataset files
+# Datasets, models, and runtime outputs
 *.csv
-
-# Model files
 *.pkl
 *.joblib
-
-# Logs
 *.log
+detector_log.txt
+log.txt
+simulator_pid.txt
 
 # Environment variables
 .env
-
-*.Keylogger_Detection.csv
