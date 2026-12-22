@@ -1,11 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
 # Virtual environments
 .venv/
 .venv1/
 venv/
-
-# Python cache
-__pycache__/
-*.pyc
 
 # PyCharm
 .idea/
@@ -13,9 +14,15 @@ __pycache__/
 # Jupyter
 .ipynb_checkpoints/
 
-# OS files
-.DS_Store
-Thumbs.db
+# Dataset files
+*.csv
+
+# Model files
+*.pkl
+*.joblib
 
 # Logs
 *.log
+
+# Environment variables
+.env
