@@ -26,3 +26,5 @@ venv/
 
 # Environment variables
 .env
+
+*.Keylogger_Detection.csv
