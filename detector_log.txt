@@ -1,0 +1,28 @@
+[2026-10-04 14:54:35] Suspicious process: PID=3596 Name=python.exe Score=4
+[2026-10-04 14:54:35] ML result: UNKNOWN, probability=0.0000
+[2026-10-04 14:54:35] FINAL VERDICT: SUSPICIOUS PROCESS
+[2026-10-04 14:55:06] Log file activity detected.
+[2026-10-04 14:55:09] Log file activity detected.
+[2026-10-04 14:55:12] Log file activity detected.
+[2026-10-04 14:55:15] Log file activity detected.
+[2026-10-04 17:48:36] SUSPICIOUS PROCESS | PID=20600 | Process=python.exe | Score=4
+[2026-10-04 17:48:36] FINAL VERDICT | PID=20600 | Process=python.exe | Verdict=SUSPICIOUS PROCESS
+[2026-10-04 17:49:07] Log file activity detected.
+[2026-10-04 17:50:25] SUSPICIOUS PROCESS | PID=18260 | Process=python.exe | Score=4
+[2026-10-04 17:50:25] FINAL VERDICT | PID=18260 | Process=python.exe | Verdict=SUSPICIOUS PROCESS
+[2026-10-04 18:02:07] SUSPICIOUS PROCESS | PID=3592 | Process=python.exe | Score=4
+[2026-10-04 18:02:07] FINAL VERDICT | PID=3592 | Process=python.exe | Verdict=SUSPICIOUS PROCESS
+[2026-10-04 18:05:05] SUSPICIOUS PROCESS | PID=15832 | Process=python.exe | Score=4
+[2026-10-04 18:05:05] FINAL VERDICT | PID=15832 | Process=python.exe | Verdict=SUSPICIOUS PROCESS
+[2026-10-04 18:07:28] SUSPICIOUS PROCESS | PID=20016 | Process=python.exe | Score=4
+[2026-10-04 18:07:28] FINAL VERDICT | PID=20016 | Process=python.exe | Verdict=SUSPICIOUS PROCESS
+[2026-10-04 18:08:17] SUSPICIOUS PROCESS | PID=16584 | Process=python.exe | Score=4
+[2026-10-04 18:08:17] FINAL VERDICT | PID=16584 | Process=python.exe | Verdict=SUSPICIOUS PROCESS
+[2026-10-04 18:08:33] Log file activity detected.
+[2026-10-04 18:08:36] Log file activity detected.
+[2026-10-04 18:36:32] SUSPICIOUS PROCESS | PID=13748 | Process=SystemSettings.exe | Score=3
+[2026-10-04 18:36:32] FINAL VERDICT | PID=13748 | Process=SystemSettings.exe | Verdict=SUSPICIOUS ACTIVITY
+[2026-10-04 18:40:18] Log file activity detected.
+[2026-10-04 18:47:25] SUSPICIOUS PROCESS | PID=14744 | Process=python.exe | Score=4
+[2026-10-04 18:47:25] FINAL VERDICT | PID=14744 | Process=python.exe | Verdict=SUSPICIOUS PROCESS
+[2026-10-04 18:47:57] Log file activity detected.
